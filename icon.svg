@@ -1,14 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="112" fill="#9fd8b0"/>
-  <g>
-  <path d="M256 236 C206 206 128 198 52 210 L52 432 C128 420 206 428 256 460 Z" fill="#7cc596"/>
-  <path d="M256 236 C306 206 384 198 460 210 L460 432 C384 420 306 428 256 460 Z" fill="#7cc596"/>
-  <path d="M256 236 L256 460" stroke="#5fae7c" stroke-width="6" stroke-linecap="round"/>
-  <g fill="none" stroke="#a6dbb8" stroke-width="7" stroke-linecap="round">
-    <path d="M84 300 C150 290 204 296 236 312"/><path d="M84 340 C150 330 204 336 236 352"/><path d="M84 380 C150 370 204 376 236 392"/>
-    <path d="M428 300 C362 290 308 296 276 312"/><path d="M428 340 C362 330 308 336 276 352"/><path d="M428 380 C362 370 308 376 276 392"/>
-  </g>
-</g>
+  
   <g fill="#ffffff">
     <!-- wings: straight, slight taper, rounded tips -->
     <path d="M60 214 Q48 216 48 230 L48 246 Q48 258 60 258 L452 258 Q464 258 464 246 L464 230 Q464 216 452 214 L300 200 L212 200 Z"/>
