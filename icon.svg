@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1f7a3f"/>
+  <g fill="#ffffff">
+    <!-- wings: straight, slight taper, rounded tips -->
+    <path d="M60 214 Q48 216 48 230 L48 246 Q48 258 60 258 L452 258 Q464 258 464 246 L464 230 Q464 216 452 214 L300 200 L212 200 Z"/>
+    <!-- fuselage -->
+    <path d="M256 72 C272 72 279 104 280 140 L281 300 C281 350 270 396 264 440 L248 440 C242 396 231 350 231 300 L232 140 C233 104 240 72 256 72 Z"/>
+    <!-- T-tail horizontal stabilizer -->
+    <path d="M176 418 Q168 420 168 430 L168 438 Q168 446 178 446 L334 446 Q344 446 344 438 L344 430 Q344 420 336 418 L270 410 L242 410 Z"/>
+    <!-- engine nacelles -->
+    <rect x="144" y="150" width="36" height="140" rx="18"/>
+    <rect x="332" y="150" width="36" height="140" rx="18"/>
+    <!-- propeller discs (blades) -->
+    <rect x="118" y="152" width="88" height="9" rx="4.5"/>
+    <rect x="306" y="152" width="88" height="9" rx="4.5"/>
+  </g>
+  <!-- cockpit windows -->
+  <path d="M245 120 Q256 111 267 120 L266 134 L246 134 Z" fill="#1f7a3f" opacity=".55"/>
+</svg>
