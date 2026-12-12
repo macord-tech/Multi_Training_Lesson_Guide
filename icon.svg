@@ -1,6 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="112" fill="#9fd8b0"/>
-  <g transform="translate(256 46) scale(0.7) translate(-256 -72)"><g fill="#ffffff">
+  <g>
+  <path d="M256 236 C206 206 128 198 52 210 L52 432 C128 420 206 428 256 460 Z" fill="#7cc596"/>
+  <path d="M256 236 C306 206 384 198 460 210 L460 432 C384 420 306 428 256 460 Z" fill="#7cc596"/>
+  <path d="M256 236 L256 460" stroke="#5fae7c" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#a6dbb8" stroke-width="7" stroke-linecap="round">
+    <path d="M84 300 C150 290 204 296 236 312"/><path d="M84 340 C150 330 204 336 236 352"/><path d="M84 380 C150 370 204 376 236 392"/>
+    <path d="M428 300 C362 290 308 296 276 312"/><path d="M428 340 C362 330 308 336 276 352"/><path d="M428 380 C362 370 308 376 276 392"/>
+  </g>
+</g>
+  <g fill="#ffffff">
     <!-- wings: straight, slight taper, rounded tips -->
     <path d="M60 214 Q48 216 48 230 L48 246 Q48 258 60 258 L452 258 Q464 258 464 246 L464 230 Q464 216 452 214 L300 200 L212 200 Z"/>
     <!-- fuselage -->
@@ -15,15 +24,6 @@
     <rect x="306" y="152" width="88" height="9" rx="4.5"/>
   </g>
   <!-- cockpit windows -->
-  <path d="M245 120 Q256 111 267 120 L266 134 L246 134 Z" fill="#5fae7c" opacity=".55"/>
-</g>
-  <g transform="translate(0 6)">
-  <path d="M256 352 C222 334 168 328 112 336 L112 440 C168 432 222 438 256 456 Z" fill="#ffffff"/>
-  <path d="M256 352 C290 334 344 328 400 336 L400 440 C344 432 290 438 256 456 Z" fill="#ffffff"/>
-  <path d="M256 352 L256 456" stroke="#5fae7c" stroke-width="5" stroke-linecap="round"/>
-  <g fill="none" stroke="#9fd3b1" stroke-width="5" stroke-linecap="round">
-    <path d="M140 362 C180 356 214 360 238 370"/><path d="M140 384 C180 378 214 382 238 392"/><path d="M140 406 C180 400 214 404 238 414"/>
-    <path d="M372 362 C332 356 298 360 274 370"/><path d="M372 384 C332 378 298 382 274 392"/><path d="M372 406 C332 400 298 404 274 414"/>
-  </g>
-</g>
+  <path d="M245 120 Q256 111 267 120 L266 134 L246 134 Z" fill="#1f7a3f" opacity=".55"/>
+
 </svg>
