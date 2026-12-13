@@ -97,6 +97,9 @@ mark.cur{background:#ffb84d}
 #totop{position:fixed;right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;width:48px;height:48px;border-radius:50%;border:0;background:#16263f;color:#fff;font-size:22px;box-shadow:0 2px 10px rgba(0,0,0,.25);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
 #totop.show{opacity:.9;pointer-events:auto}
 #scrim{display:none}
+/* no text selection or copying (search box excepted) */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 .tools #hdrmin{font-size:15px;line-height:1;min-width:40px;padding-left:8px;padding-right:8px}
 header.top.min{padding-top:calc(5px + env(safe-area-inset-top));padding-bottom:5px;flex-wrap:nowrap}
 header.top.min h1{font-size:14px;flex:1 1 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -296,6 +299,10 @@ header.top{position:sticky}
  const hdr=document.querySelector('header.top');
  const setH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
  setH();window.addEventListener('resize',setH);if(window.ResizeObserver)new ResizeObserver(setH).observe(hdr);
+ // block copying, cutting, dragging text and the right-click / long-press menu (search box still works)
+ const inField=e=>e.target&&e.target.closest&&e.target.closest('input,textarea');
+ ['copy','cut','dragstart','contextmenu','selectstart'].forEach(t=>document.addEventListener(t,e=>{if(!inField(e))e.preventDefault()}));
+ document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&/^[acsu]$/i.test(e.key)&&!inField(e))e.preventDefault()});
  // minimize / restore the top bar (remembered in this browser)
  const hm=document.getElementById('hdrmin');
  const setMin=m=>{hdr.classList.toggle('min',m);hm.textContent=m?'▾':'▴';hm.setAttribute('aria-expanded',!m);
