@@ -2,7 +2,7 @@
 // Every file is served from the cache straight away (works with no signal),
 // then refreshed from the network in the background when there is one.
 // Bump VERSION whenever the file list changes.
-const VERSION = 'be76-me-v4';
+const VERSION = 'be76-me-v5';
 const FILES = [
   './',
   'index.html',
